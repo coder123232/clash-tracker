@@ -1,0 +1,11 @@
+clash-tracker/
+│ package.json        (created by create-expo-app)
+│ App.tsx
+└── src/
+    ├── api.ts
+    ├── clash.ts
+    ├── firebase.ts
+    ├── firestore.ts
+    ├── secure.ts
+    ├── storage.ts
+    └── theme.ts
